@@ -113,7 +113,7 @@ def main():
     # Генерируем отчет
     report_text = generate_report(stats)
 
-    # Выводим в консоль
+    # Выводим в консоль.
     print("\n" + report_text)
 
     # Сохраняем в файл.
