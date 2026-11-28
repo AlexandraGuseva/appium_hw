@@ -1,0 +1,48 @@
+Отчёт о состоянии системы:
+Пользователи системы: 'nobody', '_neuralengine', '_accessoryupdater', '_trustd', '_diskimagesiod', ...
+Процессов запущено: 506
+
+Пользовательских процессов:
+aleksandra: 344
+root: 92
+_diskimagesiod: 10
+_cmiodalassistants: 5
+_coreaudiod: 4
+_driverkit: 4
+_applepay: 3
+_locationd: 3
+_fpsd: 3
+_accessoryupdater: 3
+_windowserver: 2
+_mds_stores: 2
+_gamecontrollerd: 2
+_softwareupdate: 2
+_appleevents: 2
+_nsurlsessiond: 2
+_audiomxd: 2
+_netbios: 1
+_trustd: 1
+_biome: 1
+nobody: 1
+_oahd: 1
+_neuralengine: 1
+_rmd: 1
+_installcoordinationd: 1
+_securityagent: 1
+_appinstalld: 1
+_nearbyd: 1
+_ctkd: 1
+_spotlight: 1
+_analyticsd: 1
+_modelmanagerd: 1
+_mdnsresponder: 1
+_networkd: 1
+_corespeechd: 1
+_distnote: 1
+_timed: 1
+_usbmuxd: 1
+
+Всего памяти используется: 44.4%
+Всего CPU используется: 106.0%
+Больше всего памяти использует: (/Applications/PyChar, 6.3%)
+Больше всего CPU использует: (/System/Library/Fram, 34.5%)
