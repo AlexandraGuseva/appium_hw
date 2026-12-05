@@ -1,0 +1,6 @@
+.idea
+allure-results/
+_pycache_/
+*.log
+*.tar.gz
+*.apk
